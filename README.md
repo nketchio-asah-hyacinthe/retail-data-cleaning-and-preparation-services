@@ -1,4 +1,4 @@
-#  # Retail Data Cleaning and Preparation Services
+# Retail Data Cleaning and Preparation Services
 
 A practical retail data preparation project demonstrating how to assess data quality, clean a dataset, and prepare features for analysis or machine learning.
 
